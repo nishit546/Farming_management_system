@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "82f8c82c-86a6-42e5-be78-4dfdabddcca9",
+    "isActive": true,
+    "label": "daystoflower",
+    "name": "daystoflower",
+    "type": "select",
+    "required": true,
+    "order": 1
+  },
+  {
+    "_id": "60da6997-5fc6-40f6-9e97-e719f977a047",
+    "isActive": true,
+    "label": "daystoflower",
+    "name": "daystoflower",
+    "type": "text",
+    "required": true,
+    "order": 2
+  }
+]

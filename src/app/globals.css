@@ -1,0 +1,115 @@
+:root {
+  /* Color Palette - Premium Dark Agriculture */
+  --bg-app: #0a0b0a; /* Very dark organic green/black */
+  --bg-panel: #141615;
+  --bg-card: #1c1f1d;
+  
+  --primary: #4ade80; /* Vibrant seedling green */
+  --primary-glow: rgba(74, 222, 128, 0.4);
+  --secondary: #fbbf24; /* Harvest yellow */
+  
+  --text-main: #f0fdf4;
+  --text-muted: #86efac;
+  --text-dim: #4b5563;
+  
+  --border-subtle: #2d3630;
+  --border-active: #4ade80;
+  
+  --status-success: #22c55e;
+  --status-error: #ef4444;
+  --status-pending: #f59e0b;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Spacing & Layout */
+  --radius-md: 0.75rem;
+  --radius-lg: 1.0rem;
+  --header-height: 64px;
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(20, 22, 21, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --backdrop-blur: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #000;
+  box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+/* Typography map */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-app);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
